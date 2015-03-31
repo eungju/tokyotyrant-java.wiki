@@ -10,7 +10,7 @@
 
 ## Release 0.5
  * Improved stability and performance
- * Reduced code complexity by using [http://www.jboss.org/file-access/default/members/netty/freezone/api/3.1/org/jboss/netty/buffer/ChannelBuffer.html ChannelBuffer] of Netty
+ * Reduced code complexity by using [ChannelBuffer](http://www.jboss.org/file-access/default/members/netty/freezone/api/3.1/org/jboss/netty/buffer/ChannelBuffer.html) of Netty
  * Experimental NettyNetworking
 
 ## Release 0.4
@@ -34,4 +34,4 @@ Aligned the RDB API to Tokyo Tyrant 1.1.9.
  * Renamed putrtt to putshl 
 
 ## Release 0.1
-[http://www.bitbucket.org/EP/tokyotyrant-java/src/aa077f81f4ae/src/main/java/tokyotyrant/RDB.java RDB] is the only dependable interface. the RDB interface is similar to the official Tokyo Tyrant C/Perl/Ruby API.
+[RDB](https://github.com/eungju/tokyotyrant-java/blob/4b73787b30b0eba1fe841349522a77ec7854e1e5/src/main/java/tokyotyrant/RDB.java) is the only dependable interface. the RDB interface is similar to the official Tokyo Tyrant C/Perl/Ruby API.
